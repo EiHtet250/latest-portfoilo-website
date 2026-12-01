@@ -23,7 +23,6 @@ export const profile = {
   stats: [
     { value: '4', label: 'Team projects' },
     { value: '3', label: 'Competitions' },
-    { value: '3.4', label: 'Current GPA' },
   ],
 };
 
@@ -81,7 +80,11 @@ export const projects = [
     role: 'Front-end developer',
     categories: ['web'],
     period: 'Nov 2026 · School project',
-    images: [`${SITE}/images/travel-list.png`], // TODO: add a screenshot of the app as public/images/travel-list.png
+    images: [
+      `${SITE}/images/travel-list-packing.png`,
+      `${SITE}/images/travel-list.png`,
+      `${SITE}/images/travel-list-done.png`,
+    ],
     summary: 'A packing list for trips. Add what you need to bring, tick things off as you pack, and see how much is left.',
     contribution: [
       'Split the app into small React components: Logo, Form, PackingList, Item and Stats',
@@ -126,7 +129,7 @@ export const projects = [
     role: 'Mobile app developer',
     categories: ['mobile'],
     period: 'Nov 2026 · C346 Mobile App Development',
-    images: [`${SITE}/images/pokemon-home.png`], // TODO: add public/images/pokemon-home.png (and more screenshots)
+    images: [`${SITE}/images/pokemon-home.webp`, `${SITE}/images/pokemon-add.webp`],
     summary: 'A React Native app for keeping track of Pokémon cards, sorted by type, with the real card artwork for each one.',
     contribution: [
       'Grouped cards into Water, Fire and Air sections with a SectionList, each with its own colour and icon',
@@ -198,6 +201,26 @@ export const projects = [
     outcome: 'The robot ran smoothly in our pool tests.',
     demo: null,
     code: null, // TODO: add the GitHub link for the robot code
+  },
+  {
+    id: 'campuscycle',
+    title: 'CampusCycle',
+    role: 'Full-stack developer (reports)',
+    categories: ['web'],
+    period: 'Jul – Nov 2026 · C237 Software Application Development',
+    images: [`${SITE}/images/campuscycle-home.png`], // TODO: add a screenshot as public/images/campuscycle-home.png
+    summary: 'A second-hand marketplace for students to buy and sell items on campus, built with Express, EJS and MySQL by a team of six.',
+    contribution: [
+      'Owned the reports feature: users can report a product or a seller, pick a category and attach an evidence image',
+      'Built a My Reports page where users can edit or delete a report while it is still pending',
+      'Made reporting login-only and blocked users from reporting themselves',
+      'Built the admin side: admins review reports, choose a decision and action, and write a resolution message the reporter can read',
+    ],
+    tags: ['Node.js', 'Express', 'EJS', 'MySQL', 'Bootstrap', 'Vercel'],
+    outcome: 'Resolved reports give users updates on what happened, so no separate notifications table was needed.',
+    demo: 'https://c237-software-development-ca-2.vercel.app/',
+    video: null,
+    code: 'https://github.com/HeinThuNyiNyi/C237_SoftwareDevelopment_CA2',
   },
   {
     id: 'wellness',
